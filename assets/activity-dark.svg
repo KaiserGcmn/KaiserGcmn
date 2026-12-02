@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" role="img" aria-label="Contributions: 3, Commits: 2, Current streak: 1 day, Longest streak: 1 day" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Contributions: 3, Commits: 2, Current streak: 1 day, Longest streak: 1 day</title>
+<rect x=".5" y=".5" width="839" height="95" rx="6" fill="none" stroke="#3d444d"/>
+<text x="28.0" y="46" font-size="24" font-weight="600" fill="#f0f6fc">3</text><text x="28.0" y="68" font-size="13" fill="#9198a1">Contributions</text>
+<path d="M210.0,26 V70" stroke="#3d444d"/>
+<text x="224.0" y="46" font-size="24" font-weight="600" fill="#f0f6fc">2</text><text x="224.0" y="68" font-size="13" fill="#9198a1">Commits</text>
+<path d="M406.0,26 V70" stroke="#3d444d"/>
+<text x="420.0" y="46" font-size="24" font-weight="600" fill="#f0f6fc">1 day</text><text x="420.0" y="68" font-size="13" fill="#9198a1">Current streak</text>
+<path d="M602.0,26 V70" stroke="#3d444d"/>
+<text x="616.0" y="46" font-size="24" font-weight="600" fill="#f0f6fc">1 day</text><text x="616.0" y="68" font-size="13" fill="#9198a1">Longest streak</text>
+</svg>
