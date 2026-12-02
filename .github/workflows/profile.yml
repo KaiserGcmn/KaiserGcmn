@@ -20,11 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-      - run: pip install fonttools==4.69.1
-      - run: python tools/build.py
+      - run: python3 tools/build.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: commit changed cards
