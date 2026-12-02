@@ -2,7 +2,7 @@
 
 I'm a computer engineering student and an engineer in the making. I want to explore
 different areas of my field and gain hands-on experience along the way. I feel most
-drawn to artificial intelligence and cybersecurity.
+drawn to artificial intelligence and cybersecurity, and I'm also interested in embedded systems.
 
 **Languages**
 
