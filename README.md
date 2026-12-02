@@ -1,8 +1,17 @@
 ## Hi, I'm Kaiser
 
-I'm a computer engineering student and an engineer in the making. I want to explore
-different areas of my field and gain hands-on experience along the way. I feel most
-drawn to artificial intelligence and cybersecurity, and I'm also interested in embedded systems.
+I'm a computer engineering student and an engineer in the making. I'm still exploring
+which direction I want to grow in, so I try to work across different areas of my field
+and learn by building things myself.
+
+The fields I feel closest to are artificial intelligence and cybersecurity. I'm curious
+about how intelligent systems learn and make decisions, and about how systems are
+attacked and defended. I'm also interested in embedded systems, where software meets
+hardware.
+
+I mostly work with C++, C#, Python and Rust, and I use Linux as my daily system. My goal
+is to keep gaining hands-on experience through projects and turn what I learn into solid
+engineering skills.
 
 **Languages**
 
