@@ -1,6 +1,8 @@
 ## Hi, I'm Kaiser
 
-Computer engineering student.
+I'm a computer engineering student and an engineer in the making. I want to explore
+different areas of my field and gain hands-on experience along the way. I feel most
+drawn to artificial intelligence and cybersecurity.
 
 **Languages**
 
