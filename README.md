@@ -1,4 +1,4 @@
-## Hi, I'm Kaiser
+## Hi, I'm Arda 
 
 I'm a computer engineering student and an engineer in the making. I'm still exploring
 which direction I want to grow in, so I try to work across different areas of my field
