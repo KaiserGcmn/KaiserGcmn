@@ -13,6 +13,17 @@ I mostly work with C++, C#, Python and Rust, and I use Linux as my daily system.
 is to keep gaining hands-on experience through projects and turn what I learn into solid
 engineering skills.
 
+**Projects**
+
+- [system-check](https://github.com/KaiserGcmn/system-check): tells you when an update undoes a change you made on a
+  Linux computer. Python, tested automatically on Debian, Ubuntu, Fedora and Arch.
+- [devuan-config](https://github.com/KaiserGcmn/devuan-config): my Linux desktop, with my own panels, login screen and
+  lock screen around dwm, and an installer.
+- [dwm-wallpaper](https://github.com/KaiserGcmn/dwm-wallpaper): pictures, GIFs and videos as wallpaper on X11, also for
+  the login and lock screen.
+- [voice-clone](https://github.com/KaiserGcmn/voice-clone): offline voice cloning built on Chatterbox, with a window, a
+  command line and extra work for Turkish.
+
 **Languages**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat&logo=rust&logoColor=white)
